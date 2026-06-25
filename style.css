@@ -1,0 +1,26 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f0ff;
+  color: #222;
+}
+
+.profile-card {
+  max-width: 720px;
+  margin: 60px auto;
+  padding: 32px;
+  background: white;
+  border-radius: 16px;
+}
+
+.greeting {
+  font-size: 32px;
+}
+
+.name {
+  font-size: 25px;
+}
+
+.department {
+  font-size: 20px;
+}
